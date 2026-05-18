@@ -215,13 +215,13 @@ public class WishService {
         String lowerRequest = request.toLowerCase();
 
         if (lowerRequest.contains("java")) {
-            return "🧙 Thần đèn nói: Java là ngôn ngữ mạnh mẽ! Hãy trở thành một Java Developer. Bạn có thể học Spring Boot để xây dựng các ứng dụng web chuyên nghiệp. Mức lương rất cạnh tranh!";
+            return "Thần đèn nói: Java là ngôn ngữ mạnh mẽ! Hãy trở thành một Java Developer. Bạn có thể học Spring Boot để xây dựng các ứng dụng web chuyên nghiệp. Mức lương rất cạnh tranh!";
         } else if (lowerRequest.contains("python")) {
-            return "🧙 Thần đèn nói: Python là tương lai! Hãy theo đuổi AI/Machine Learning hoặc Data Science. Các công ty tech lớn luôn tìm kiếm Python developers.";
+            return "Thần đèn nói: Python là tương lai! Hãy theo đuổi AI/Machine Learning hoặc Data Science. Các công ty tech lớn luôn tìm kiếm Python developers.";
         } else if (lowerRequest.contains("frontend") || lowerRequest.contains("web")) {
-            return "🧙 Thần đèn nói: Frontend developing rất được săn đón! Học React, Vue hoặc Angular. Nhu cầu lớn, lương cao, và công việc linh hoạt.";
+            return "Thần đèn nói: Frontend developing rất được săn đón! Học React, Vue hoặc Angular. Nhu cầu lớn, lương cao, và công việc linh hoạt.";
         } else {
-            return "🧙 Thần đèn nói: Bất kỳ lĩnh vực tech nào bạn chọn, hãy học từng bước, xây dựng portfolio, và apply cho các công ty. Sự kiên trì là chìa khóa thành công!";
+            return "Thần đèn nói: Bất kỳ lĩnh vực tech nào bạn chọn, hãy học từng bước, xây dựng portfolio, và apply cho các công ty. Sự kiên trì là chìa khóa thành công!";
         }
     }
 
@@ -229,13 +229,13 @@ public class WishService {
         String lowerRequest = request.toLowerCase();
 
         if (lowerRequest.contains("tiết kiệm") || lowerRequest.contains("save")) {
-            return "🧙 Thần đèn nói: Tiết kiệm 20-30% thu nhập hàng tháng. Bắt đầu nhỏ, tăng dần. Lợi nhuận từ tiết kiệm sẽ giúp bạn xây dựng tài sản dài hạn.";
+            return "Thần đèn nói: Tiết kiệm 20-30% thu nhập hàng tháng. Bắt đầu nhỏ, tăng dần. Lợi nhuận từ tiết kiệm sẽ giúp bạn xây dựng tài sản dài hạn.";
         } else if (lowerRequest.contains("đầu tư") || lowerRequest.contains("invest")) {
-            return "🧙 Thần đèn nói: Trước khi đầu tư, hãy học về các công cụ đầu tư (cổ phiếu, trái phiếu, crypto). Đa dạng hóa danh mục để giảm rủi ro. Tìm kiếm sự tư vấn từ các chuyên gia!";
+            return "Thần đèn nói: Trước khi đầu tư, hãy học về các công cụ đầu tư (cổ phiếu, trái phiếu, crypto). Đa dạng hóa danh mục để giảm rủi ro. Tìm kiếm sự tư vấn từ các chuyên gia!";
         } else if (lowerRequest.contains("nợ") || lowerRequest.contains("debt")) {
-            return "🧙 Thần đèn nói: Trả nợ nhanh nhất có thể, ưu tiên nợ lãi suất cao. Lập kế hoạch thanh toán chi tiết và kiên trì tuân theo nó. Tự do tài chính bắt đầu từ việc không có nợ!";
+            return "Thần đèn nói: Trả nợ nhanh nhất có thể, ưu tiên nợ lãi suất cao. Lập kế hoạch thanh toán chi tiết và kiên trì tuân theo nó. Tự do tài chính bắt đầu từ việc không có nợ!";
         } else {
-            return "🧙 Thần đèn nói: Quản lý tài chính không phải là kỳ tích. Hãy lập ngân sách, theo dõi chi tiêu, tiết kiệm đều đặn, và đầu tư thông minh. Kiên nhẫn là phương pháp thần kỳ của giàu có!";
+            return "Thần đèn nói: Quản lý tài chính không phải là kỳ tích. Hãy lập ngân sách, theo dõi chi tiêu, tiết kiệm đều đặn, và đầu tư thông minh. Kiên nhẫn là phương pháp thần kỳ của giàu có!";
         }
     }
 
@@ -243,13 +243,13 @@ public class WishService {
         String lowerRequest = request.toLowerCase();
 
         if (lowerRequest.contains("tập luyện") || lowerRequest.contains("exercise")) {
-            return "🧙 Thần đèn nói: Tập luyện 30 phút mỗi ngày. Chọn một hoạt động bạn yêu thích (chạy, yoga, bơi). Tính nhất quán là mẹ của sự thành công trong sức khỏe!";
+            return "Thần đèn nói: Tập luyện 30 phút mỗi ngày. Chọn một hoạt động bạn yêu thích (chạy, yoga, bơi). Tính nhất quán là mẹ của sự thành công trong sức khỏe!";
         } else if (lowerRequest.contains("ăn") || lowerRequest.contains("diet")) {
-            return "🧙 Thần đèn nói: Ăn nhiều rau xanh, protein, và cũng vận động. Giảm đồ ngọt và đồ fried. Cơ thể bạn là những gì bạn ăn—hãy chọn khôn ngoan!";
+            return "Thần đèn nói: Ăn nhiều rau xanh, protein, và cũng vận động. Giảm đồ ngọt và đồ fried. Cơ thể bạn là những gì bạn ăn—hãy chọn khôn ngoan!";
         } else if (lowerRequest.contains("ngủ") || lowerRequest.contains("sleep")) {
-            return "🧙 Thần đèn nói: Ngủ 7-9 giờ mỗi đêm. Tạo thói quen ngủ đều đặn, tránh màn hình trước khi ngủ. Giấc ngủ tốt là nền tảng của sức khỏe!";
+            return "Thần đèn nói: Ngủ 7-9 giờ mỗi đêm. Tạo thói quen ngủ đều đặn, tránh màn hình trước khi ngủ. Giấc ngủ tốt là nền tảng của sức khỏe!";
         } else {
-            return "🧙 Thần đèn nói: Sức khỏe thật sự là của cải vĩ đại nhất! Tập luyện đều đặn, ăn uống cân bằng, ngủ sâu, và quản lý căng thẳng. Thường xuyên kiểm tra sức khỏe với bác sĩ!";
+            return "Thần đèn nói: Sức khỏe thật sự là của cải vĩ đại nhất! Tập luyện đều đặn, ăn uống cân bằng, ngủ sâu, và quản lý căng thẳng. Thường xuyên kiểm tra sức khỏe với bác sĩ!";
         }
     }
 
